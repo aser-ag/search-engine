@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if query %}{{ query }} — {% endif %}VectorSearch</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="{% if query %}results-mode{% else %}home-mode{% endif %}">
+  {% if not query %}
+    <main class="home-container">
+      <h1 class="wordmark">
+        <span class="wm-blue">V</span><span class="wm-red">e</span><span class="wm-yellow">c</span><span class="wm-blue">t</span><span class="wm-green">o</span><span class="wm-red">r</span><span class="wm-dark">Search</span>
+      </h1>
+      <p class="subtitle">Local TF-IDF &amp; Cosine Similarity Search Engine</p>
+
+      <form class="search-form home-form" action="{{ url_for('index') }}" method="get">
+        <div class="search-box">
+          <input
+            type="text"
+            name="q"
+            placeholder="Search indexed documents..."
+            aria-label="Search query"
+            autofocus
+            required
+          >
+        </div>
+        <div class="button-row">
+          <button type="submit" class="btn-primary">Search</button>
+        </div>
+      </form>
+
+      <p class="corpus-summary">
+        Indexed corpus: <strong>{{ num_docs }}</strong> documents &middot;
+        <strong>{{ "{:,}".format(vocab_size) }}</strong> unique vocabulary terms
+      </p>
+    </main>
+  {% else %}
+    <header class="results-header">
+      <a class="wordmark compact" href="{{ url_for('index') }}">
+        <span class="wm-blue">V</span><span class="wm-red">e</span><span class="wm-yellow">c</span><span class="wm-blue">t</span><span class="wm-green">o</span><span class="wm-red">r</span><span class="wm-dark">Search</span>
+      </a>
+      <form class="search-form top-form" action="{{ url_for('index') }}" method="get">
+        <div class="search-box compact">
+          <input
+            type="text"
+            name="q"
+            value="{{ query }}"
+            placeholder="Search indexed documents..."
+            aria-label="Search query"
+          >
+          <button type="submit" class="btn-inline">Search</button>
+        </div>
+      </form>
+    </header>
+
+    <main class="results-container">
+      {% set shown = search_response.results | length %}
+      <div class="stats-bar">
+        Showing top {{ shown }} of {{ search_response.total_matches }} result{{ 's' if search_response.total_matches != 1 else '' }}
+        ({{ "%.2f"|format(search_response.latency_ms) }} ms)
+        <span class="divider">|</span>
+        Processed terms:
+        {% if search_response.processed_query_terms %}
+          <code>[{{ search_response.processed_query_terms | join(", ") }}]</code>
+        {% else %}
+          <code>[]</code>
+        {% endif %}
+      </div>
+
+      {% if search_response.results %}
+        <ol class="results-list">
+          {% for result in search_response.results %}
+            <li class="result-card">
+              <div class="result-meta">
+                <span class="doc-id">{{ result.doc_id }}</span>
+                <span class="score-badge">Cosine score: {{ "%.4f"|format(result.score) }}</span>
+              </div>
+              <h2 class="result-title">
+                <a href="{{ url_for('view_document', doc_id=result.doc_id, q=query) }}">{{ result.title }}</a>
+              </h2>
+              <p class="result-snippet">{{ result.snippet }}</p>
+            </li>
+          {% endfor %}
+        </ol>
+      {% else %}
+        <div class="empty-state">
+          <p class="empty-title">No matching documents found.</p>
+          <p class="empty-hint">Try different keywords or fewer terms.</p>
+        </div>
+      {% endif %}
+    </main>
+  {% endif %}
+</body>
+</html>

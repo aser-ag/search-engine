@@ -1,0 +1,842 @@
+{
+  "doc_001": {
+    "title": "Information retrieval",
+    "filename": "doc_001.txt",
+    "length": 2423,
+    "norm": 64.86258933677529,
+    "snippet": "In computing and information science, information retrieval (IR) is the task of identifying and retrieving information system resources that are relevant to an information need. The information need..."
+  },
+  "doc_002": {
+    "title": "Machine learning",
+    "filename": "doc_002.txt",
+    "length": 5569,
+    "norm": 86.39423015106287,
+    "snippet": "Machine learning (ML) is a process in the field of artificial intelligence where a computer system uses statistical algorithms, often neural networks, to encode underlying patterns from data and..."
+  },
+  "doc_003": {
+    "title": "Artificial intelligence",
+    "filename": "doc_003.txt",
+    "length": 8339,
+    "norm": 111.57303802388762,
+    "snippet": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and..."
+  },
+  "doc_004": {
+    "title": "Algorithm",
+    "filename": "doc_004.txt",
+    "length": 2469,
+    "norm": 64.19364541350357,
+    "snippet": "In mathematics and computer science, an algorithm ( ) is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation...."
+  },
+  "doc_005": {
+    "title": "Data structure",
+    "filename": "doc_005.txt",
+    "length": 896,
+    "norm": 38.09352770036963,
+    "snippet": "In computer science, a data structure is a way to organize and store data that is usually chosen for efficient access to data. More precisely, a data structure is the physical implementation of a..."
+  },
+  "doc_006": {
+    "title": "Operating system",
+    "filename": "doc_006.txt",
+    "length": 3661,
+    "norm": 69.84203230458697,
+    "snippet": "An operating system (OS) is system software that manages computer hardware and software resources and provides common services for computer programs. Time-sharing operating systems schedule tasks for..."
+  },
+  "doc_007": {
+    "title": "Computer network",
+    "filename": "doc_007.txt",
+    "length": 4919,
+    "norm": 84.64230434484966,
+    "snippet": "In computer science, computer engineering, and telecommunications, a computer network is a group of communicating computers and peripherals called hosts, which communicate data to other hosts via..."
+  },
+  "doc_008": {
+    "title": "Database",
+    "filename": "doc_008.txt",
+    "length": 5319,
+    "norm": 79.42243449276297,
+    "snippet": "In computing, a database is an organized collection of data or a type of data store based on the use of a database management system (DBMS), the software that interacts with end users, applications..."
+  },
+  "doc_009": {
+    "title": "Cryptography",
+    "filename": "doc_009.txt",
+    "length": 4984,
+    "norm": 88.41980055600384,
+    "snippet": "Cryptography, or cryptology, is the practice and study of techniques for secure communication in the presence of adversarial behavior. More generally, cryptography is about constructing and analyzing..."
+  },
+  "doc_010": {
+    "title": "Compiler",
+    "filename": "doc_010.txt",
+    "length": 3686,
+    "norm": 69.69575076917022,
+    "snippet": "In computing, a compiler is software that translates computer code written in one programming language (the source language) into another language (the target language). The name \"compiler\" is..."
+  },
+  "doc_011": {
+    "title": "Neural network (machine learning)",
+    "filename": "doc_011.txt",
+    "length": 4517,
+    "norm": 83.70995620868904,
+    "snippet": "In machine learning, a neural network (NN) or artificial neural network (ANN) is a computational model inspired by the structure and functions of biological neural networks. A neural network consists..."
+  },
+  "doc_012": {
+    "title": "Natural language processing",
+    "filename": "doc_012.txt",
+    "length": 2817,
+    "norm": 65.0418438031406,
+    "snippet": "Natural language processing (NLP) is the processing of natural language information by a computer. NLP is an intersectional subfield of computational linguistics and computer science, and is closely..."
+  },
+  "doc_013": {
+    "title": "Distributed computing",
+    "filename": "doc_013.txt",
+    "length": 2453,
+    "norm": 54.81167882058003,
+    "snippet": "Distributed computing is a field of computer science that studies distributed systems, defined as computer systems whose inter-communicating components are located on different networked computers...."
+  },
+  "doc_014": {
+    "title": "Software engineering",
+    "filename": "doc_014.txt",
+    "length": 2430,
+    "norm": 62.38609793509907,
+    "snippet": "Software engineering is a branch of both computer science and engineering focused on designing, developing, testing, and maintaining software applications. It involves applying engineering principles..."
+  },
+  "doc_015": {
+    "title": "Programming language",
+    "filename": "doc_015.txt",
+    "length": 3043,
+    "norm": 60.83084490194625,
+    "snippet": "A programming language is a formal language designed to express computations, typically supporting the specification of software both for humans and for computers. Execution of a program requires an..."
+  },
+  "doc_016": {
+    "title": "Computer architecture",
+    "filename": "doc_016.txt",
+    "length": 1770,
+    "norm": 51.88064232280765,
+    "snippet": "In computer science and computer engineering, a computer architecture is the conceptual design and operational structure of a computer system that define how component parts are organized and..."
+  },
+  "doc_017": {
+    "title": "Hash table",
+    "filename": "doc_017.txt",
+    "length": 2460,
+    "norm": 56.790608602938754,
+    "snippet": "In computer science, a hash table is a data structure that implements an associative array, also called a dictionary or simply map; an associative array is an abstract data type that maps keys to..."
+  },
+  "doc_018": {
+    "title": "Binary search",
+    "filename": "doc_018.txt",
+    "length": 3532,
+    "norm": 63.8592087597076,
+    "snippet": "In computer science, binary search, also known as half-interval search, logarithmic search, or binary chop, is a search algorithm that finds the position of a target value within a sorted array...."
+  },
+  "doc_019": {
+    "title": "Graph theory",
+    "filename": "doc_019.txt",
+    "length": 4724,
+    "norm": 91.56357318197304,
+    "snippet": "In mathematics and computer science, graph theory is the study of graphs, which are mathematical structures used to model pairwise relations between objects. A graph in this context is made up of..."
+  },
+  "doc_020": {
+    "title": "Big O notation",
+    "filename": "doc_020.txt",
+    "length": 2447,
+    "norm": 60.36417218276127,
+    "snippet": "Big O notation is a mathematical notation that describes the approximate size of a function on a domain. Big O is a member of a family of notations invented by the German mathematicians Paul Bachmann..."
+  },
+  "doc_021": {
+    "title": "Quantum mechanics",
+    "filename": "doc_021.txt",
+    "length": 3882,
+    "norm": 74.78030372495327,
+    "snippet": "Quantum mechanics, also known as quantum physics, is the fundamental physical theory that describes the behavior of matter and of light; the behaviors it models typically occur at and below the scale..."
+  },
+  "doc_022": {
+    "title": "General relativity",
+    "filename": "doc_022.txt",
+    "length": 6723,
+    "norm": 99.29256880371665,
+    "snippet": "General relativity, also known as the general theory of relativity, and as Einstein's theory of gravity, is the geometric theory of gravitation published by Albert Einstein in December 1915 and is..."
+  },
+  "doc_023": {
+    "title": "Thermodynamics",
+    "filename": "doc_023.txt",
+    "length": 2764,
+    "norm": 65.04500327881514,
+    "snippet": "Thermodynamics is a branch of physics that deals with heat, work, and temperature, and their relation to energy, entropy, and the physical properties of matter and radiation. The behavior of these..."
+  },
+  "doc_024": {
+    "title": "Electromagnetism",
+    "filename": "doc_024.txt",
+    "length": 1623,
+    "norm": 49.18760531596204,
+    "snippet": "In physics, electromagnetism is an interaction that occurs between particles with electric charge via electromagnetic fields. The electromagnetic force is one of the four fundamental forces of..."
+  },
+  "doc_025": {
+    "title": "Classical mechanics",
+    "filename": "doc_025.txt",
+    "length": 2880,
+    "norm": 64.52348318169267,
+    "snippet": "In physics, classical mechanics is a theory that describes the effect of forces on the motion of macroscopic objects and bulk matter, without considering quantum effects, and often without..."
+  },
+  "doc_026": {
+    "title": "Special relativity",
+    "filename": "doc_026.txt",
+    "length": 8725,
+    "norm": 103.0296839885023,
+    "snippet": "In physics, the special theory of relativity, or simply special relativity, is a scientific theory of the relationship between space and time. In Albert Einstein's 1905 paper, \"On the Electrodynamics..."
+  },
+  "doc_027": {
+    "title": "Black hole",
+    "filename": "doc_027.txt",
+    "length": 6638,
+    "norm": 89.7189351837538,
+    "snippet": "A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping. Albert Einstein's theory of general relativity, which describes gravitation as the..."
+  },
+  "doc_028": {
+    "title": "Nuclear fusion",
+    "filename": "doc_028.txt",
+    "length": 5685,
+    "norm": 92.7197091756793,
+    "snippet": "Nuclear fusion is a reaction in which two or more atomic nuclei combine to form a larger nucleus. The difference in mass between the reactants and products is manifested as either the release or the..."
+  },
+  "doc_029": {
+    "title": "Superconductivity",
+    "filename": "doc_029.txt",
+    "length": 3041,
+    "norm": 73.27510421296441,
+    "snippet": "Superconductivity is a set of physical properties observed in superconductors: materials where electrical resistance is exactly zero and magnetic fields are expelled from the material. Unlike an..."
+  },
+  "doc_030": {
+    "title": "Optics",
+    "filename": "doc_030.txt",
+    "length": 5752,
+    "norm": 91.12622399763836,
+    "snippet": "Optics is the branch of physics that studies the behaviour, manipulation, and detection of electromagnetic radiation, including its interactions with matter and instruments that use or detect it...."
+  },
+  "doc_031": {
+    "title": "Fluid dynamics",
+    "filename": "doc_031.txt",
+    "length": 2165,
+    "norm": 57.730856091796525,
+    "snippet": "In physics, physical chemistry, and engineering, fluid dynamics is a subdiscipline of fluid mechanics that describes the flow of fluids \u2013 liquids and gases. It has several subdisciplines, including..."
+  },
+  "doc_032": {
+    "title": "Standard Model",
+    "filename": "doc_032.txt",
+    "length": 2854,
+    "norm": 70.63274690142084,
+    "snippet": "The Standard Model of particle physics is the theory describing three of the four known fundamental forces (electromagnetic, weak and strong interactions \u2013 excluding gravity) in the universe and..."
+  },
+  "doc_033": {
+    "title": "Photoelectric effect",
+    "filename": "doc_033.txt",
+    "length": 2848,
+    "norm": 67.23639504071447,
+    "snippet": "The photoelectric effect is the emission of electrons from a material caused by electromagnetic radiation such as ultraviolet light. Electrons emitted in this manner are called photoelectrons. The..."
+  },
+  "doc_034": {
+    "title": "Entropy",
+    "filename": "doc_034.txt",
+    "length": 4829,
+    "norm": 76.48777138075891,
+    "snippet": "Entropy is a thermodynamic state variable that quantifies the probabilistic distribution of accessible microstates in a system. The term and the concept are used in diverse fields, from classical..."
+  },
+  "doc_035": {
+    "title": "String theory",
+    "filename": "doc_035.txt",
+    "length": 7738,
+    "norm": 100.07247729751069,
+    "snippet": "In physics, string theory is a theoretical framework in which the point-like particles of particle physics are replaced by one-dimensional objects called strings. String theory describes how these..."
+  },
+  "doc_036": {
+    "title": "Dark matter",
+    "filename": "doc_036.txt",
+    "length": 5769,
+    "norm": 92.69481748871998,
+    "snippet": "In astronomy and cosmology, dark matter is an invisible and hypothetical form of matter that does not interact with electromagnetic radiation, including light. Dark matter is implied by gravitational..."
+  },
+  "doc_037": {
+    "title": "Wave\u2013particle duality",
+    "filename": "doc_037.txt",
+    "length": 1235,
+    "norm": 44.89398463000274,
+    "snippet": "Wave\u2013particle duality is the concept in quantum mechanics that fundamental entities of the universe, like photons and electrons, exhibit particle or wave properties according to the experimental..."
+  },
+  "doc_038": {
+    "title": "Gravity",
+    "filename": "doc_038.txt",
+    "length": 3415,
+    "norm": 71.0560295526968,
+    "snippet": "In physics, gravity (from Latin gravitas 'weight'), also known as gravitation or a gravitational interaction, is a fundamental interaction, which may be described as the force that draws material..."
+  },
+  "doc_039": {
+    "title": "Semiconductor",
+    "filename": "doc_039.txt",
+    "length": 2738,
+    "norm": 67.8261307552576,
+    "snippet": "A semiconductor is a material with electrical conductivity between that of a conductor and an insulator. Its conductivity can be modified by adding impurities (\"doping\") to its crystal structure...."
+  },
+  "doc_040": {
+    "title": "Laser",
+    "filename": "doc_040.txt",
+    "length": 6320,
+    "norm": 99.09840260600379,
+    "snippet": "A laser is a device that emits light through a process of optical amplification based on the stimulated emission of electromagnetic radiation. The word laser originated as an acronym for light..."
+  },
+  "doc_041": {
+    "title": "Ancient Egypt",
+    "filename": "doc_041.txt",
+    "length": 7961,
+    "norm": 125.4331412845776,
+    "snippet": "Ancient Egypt was a cradle of civilization concentrated along the lower reaches of the Nile River in the eastern part of North Africa. It emerged from prehistoric Egypt around 3150 BC (according to..."
+  },
+  "doc_042": {
+    "title": "Roman Empire",
+    "filename": "doc_042.txt",
+    "length": 9284,
+    "norm": 133.4379822219934,
+    "snippet": "The Roman Empire was a state that dominated the Mediterranean Sea and much of Europe, Western Asia, and North Africa during the classical period, and continued to dominate the eastern Mediterranean..."
+  },
+  "doc_043": {
+    "title": "Renaissance",
+    "filename": "doc_043.txt",
+    "length": 6301,
+    "norm": 114.4896442440014,
+    "snippet": "The Renaissance (UK: rin-AY-s\u0259nss, US: REN-\u0259-sahnss, 'rebirth') was a European cultural movement taking place at the end of the Middle Ages and the beginning of the early modern era, though some..."
+  },
+  "doc_044": {
+    "title": "Industrial Revolution",
+    "filename": "doc_044.txt",
+    "length": 10710,
+    "norm": 131.7665508093183,
+    "snippet": "The Industrial Revolution, sometimes called the First Industrial Revolution in contrast to the subsequent Second Industrial Revolution, was a transitional period of the global economy toward more..."
+  },
+  "doc_045": {
+    "title": "World War I",
+    "filename": "doc_045.txt",
+    "length": 8602,
+    "norm": 120.92361259785822,
+    "snippet": "World War I, or the First World War (28 July 1914 \u2013 11 November 1918), also known as the Great War, was a global conflict between two coalitions: the Allies (or Entente) and the Central Powers. One..."
+  },
+  "doc_046": {
+    "title": "World War II",
+    "filename": "doc_046.txt",
+    "length": 8105,
+    "norm": 110.65224944650318,
+    "snippet": "World War II, or the Second World War (1 September 1939 \u2013 2 September 1945), was a global conflict between two coalitions: the Allies and the Axis powers. Nearly all of the world's countries were..."
+  },
+  "doc_047": {
+    "title": "French Revolution",
+    "filename": "doc_047.txt",
+    "length": 7848,
+    "norm": 117.32690388007846,
+    "snippet": "The French Revolution was a period resulting in the political and societal changes in France that began with the Estates General of 1789 and ended with the Coup of 18 Brumaire on 9 November 1799...."
+  },
+  "doc_048": {
+    "title": "Cold War",
+    "filename": "doc_048.txt",
+    "length": 9990,
+    "norm": 128.9234207358762,
+    "snippet": "The Cold War was a period of international geopolitical rivalry between the United States and the Soviet Union and their respective allies, the capitalist Western Bloc and communist Eastern Bloc. It..."
+  },
+  "doc_049": {
+    "title": "Silk Road",
+    "filename": "doc_049.txt",
+    "length": 5232,
+    "norm": 102.60776205841847,
+    "snippet": "The Silk Road was a network of Asian trade routes active from the second century BCE until the mid-15th century. Spanning over 6,400 km (4,000 mi) on land, it played a central role in facilitating..."
+  },
+  "doc_050": {
+    "title": "Ottoman Empire",
+    "filename": "doc_050.txt",
+    "length": 9033,
+    "norm": 128.1923814231407,
+    "snippet": "The Ottoman Empire, also known historically as Turkey or the Turkish Empire, was a state that spanned much of Southeastern Europe, West Asia, and North Africa from the 14th century to the early 20th..."
+  },
+  "doc_051": {
+    "title": "Byzantine Empire",
+    "filename": "doc_051.txt",
+    "length": 5807,
+    "norm": 111.98568792000435,
+    "snippet": "The Byzantine Empire, also known as the Eastern Roman Empire, was the continuation of the Eastern part of the Roman Empire centred on Constantinople during late antiquity and the Middle Ages. Having..."
+  },
+  "doc_052": {
+    "title": "Age of Discovery",
+    "filename": "doc_052.txt",
+    "length": 10634,
+    "norm": 143.3396419195734,
+    "snippet": "The Age of Discovery (c. 1418 \u2013 c. 1620), also known as the Age of Exploration, was part of the early modern period and overlapped with the Age of Sail. It was a period from approximately the 15th to..."
+  },
+  "doc_053": {
+    "title": "Ancient Greece",
+    "filename": "doc_053.txt",
+    "length": 4506,
+    "norm": 91.8767754085463,
+    "snippet": "Ancient Greece (Ancient Greek: \u1f19\u03bb\u03bb\u03ac\u03c2, romanized: Hell\u00e1s) was an ancient civilization existing from the Greek Dark Ages of the 12th\u20139th centuries BC to the end of classical antiquity (c. 600 AD)..."
+  },
+  "doc_054": {
+    "title": "Mongol Empire",
+    "filename": "doc_054.txt",
+    "length": 6463,
+    "norm": 116.2848658169614,
+    "snippet": "The Mongol Empire was the largest contiguous empire in history. Originating in present-day Mongolia in East Asia, the medieval empire at its height stretched from the Sea of Japan to Eastern Europe..."
+  },
+  "doc_055": {
+    "title": "Printing press",
+    "filename": "doc_055.txt",
+    "length": 4018,
+    "norm": 96.21733736593322,
+    "snippet": "A printing press is a machine that applies pressure to transfer ink onto a surface made of paper, cloth, or a similar material. Its workers are known as printing press operators. It marked a..."
+  },
+  "doc_056": {
+    "title": "Ming dynasty",
+    "filename": "doc_056.txt",
+    "length": 7201,
+    "norm": 124.25912732913946,
+    "snippet": "The Ming dynasty, officially the Great Ming, was an imperial dynasty of China that ruled from 1368 to 1644, following the collapse of the Mongol-led Yuan dynasty. The Ming was the last imperial..."
+  },
+  "doc_057": {
+    "title": "Mesopotamia",
+    "filename": "doc_057.txt",
+    "length": 4666,
+    "norm": 99.86517088914438,
+    "snippet": "Mesopotamia is a historical region of West Asia situated within the Tigris\u2013Euphrates river system, in the northern part of the Fertile Crescent. It corresponds roughly to the territory of modern..."
+  },
+  "doc_058": {
+    "title": "Aztec Empire",
+    "filename": "doc_058.txt",
+    "length": 4005,
+    "norm": 95.65350247265445,
+    "snippet": "The Aztec Empire, also known as the Triple Alliance (Classical Nahuatl: \u0112xc\u0101n Tlaht\u014dl\u014dy\u0101n, [\u02c8j\u00e9\u02d0\u0283ka\u02d0n\u0325 t\u0361\u026ca\u0294to\u02d0\u02c8l\u00f3\u02d0ja\u02d0n\u0325]), the Tenochca Empire, or the Mexica Empire, was an alliance of three Nahua..."
+  },
+  "doc_059": {
+    "title": "Magna Carta",
+    "filename": "doc_059.txt",
+    "length": 6335,
+    "norm": 103.99934728337796,
+    "snippet": "Magna Carta (Medieval Latin for \"Great Charter\"), sometimes spelled Magna Charta, is a royal charter of rights sealed by King John of England at Runnymede, near Windsor, on 15 June 1215. First..."
+  },
+  "doc_060": {
+    "title": "Space Race",
+    "filename": "doc_060.txt",
+    "length": 10120,
+    "norm": 126.39908721609154,
+    "snippet": "The Space Race (Russian: \u043a\u043e\u0441\u043c\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u0433\u043e\u043d\u043a\u0430, romanized: kosmicheskaya gonka, IPA: [k\u0250s\u02c8m\u02b2it\u0255\u026ask\u0259j\u0259 \u02c8\u0261onk\u0259]) was a 20th-century competition between the Cold War rivals, the United States and the Soviet..."
+  },
+  "doc_061": {
+    "title": "Classical music",
+    "filename": "doc_061.txt",
+    "length": 4090,
+    "norm": 86.83888125200511,
+    "snippet": "Classical music is a tradition of art music in the Western world, considered to be distinct from Western folk music or popular music. It is sometimes distinguished as Western classical music, as the..."
+  },
+  "doc_062": {
+    "title": "Jazz",
+    "filename": "doc_062.txt",
+    "length": 10014,
+    "norm": 133.02529315660968,
+    "snippet": "Jazz is a music genre that originated in the African-American communities of New Orleans, Louisiana, in the late 19th and early 20th centuries. Its roots are in blues, ragtime, European harmony..."
+  },
+  "doc_063": {
+    "title": "Rock music",
+    "filename": "doc_063.txt",
+    "length": 8824,
+    "norm": 121.2758892906765,
+    "snippet": "Rock music is a genre of popular music that originated in the United States as \"rock and roll\" in the late 1940s and early 1950s, developing into a range of styles from the late 1950s to mid-1960s..."
+  },
+  "doc_064": {
+    "title": "Symphony",
+    "filename": "doc_064.txt",
+    "length": 1974,
+    "norm": 63.847310904235236,
+    "snippet": "A symphony is an extended musical composition in Western classical music, most often for orchestra. Although the term has had many meanings from its origins in ancient Greece, by the late 18th..."
+  },
+  "doc_065": {
+    "title": "Piano",
+    "filename": "doc_065.txt",
+    "length": 5852,
+    "norm": 95.7709597881934,
+    "snippet": "A piano is a keyboard instrument that produces sound when its keys are pressed, activating an action mechanism where hammers strike strings. Modern pianos have a row of 88 black and white keys\u2014with..."
+  },
+  "doc_066": {
+    "title": "Violin",
+    "filename": "doc_066.txt",
+    "length": 6235,
+    "norm": 98.14326025162488,
+    "snippet": "The violin, sometimes referred to as a fiddle, is a wooden chordophone, and is the smallest, and thus highest-pitched instrument (soprano) in regular use in the violin family. Smaller violin-type..."
+  },
+  "doc_067": {
+    "title": "Guitar",
+    "filename": "doc_067.txt",
+    "length": 5924,
+    "norm": 91.13220490176974,
+    "snippet": "The guitar is a stringed musical instrument that is usually fretted (with some exceptions) and typically has six or twelve strings, though guitars with seven, eight and nine strings also exist. It is..."
+  },
+  "doc_068": {
+    "title": "Opera",
+    "filename": "doc_068.txt",
+    "length": 6921,
+    "norm": 121.97400887841349,
+    "snippet": "Opera is a form of Western theatre in which music is a fundamental component and dramatic roles are taken by singers. Such a \"work\" (the literal translation of the Italian word \"opera\") is typically..."
+  },
+  "doc_069": {
+    "title": "Blues",
+    "filename": "doc_069.txt",
+    "length": 6317,
+    "norm": 108.39884316687055,
+    "snippet": "Blues is a music genre and musical form that originated among African Americans in the Deep South of the United States around the 1860s. Blues has incorporated spirituals, work songs, field hollers..."
+  },
+  "doc_070": {
+    "title": "Hip-hop",
+    "filename": "doc_070.txt",
+    "length": 5464,
+    "norm": 107.64246447391757,
+    "snippet": "Hip-hop (also known as rap music or simply rap) is a genre of popular music that emerged in the early 1970s alongside an associated subculture in New York City. The musical style is a synthesis of a..."
+  },
+  "doc_071": {
+    "title": "Electronic music",
+    "filename": "doc_071.txt",
+    "length": 6774,
+    "norm": 114.12459887028517,
+    "snippet": "Electronic music broadly is a group of music genres that employ electronic musical instruments, circuitry-based music technology and software, or general-purpose electronics (such as personal..."
+  },
+  "doc_072": {
+    "title": "Ludwig van Beethoven",
+    "filename": "doc_072.txt",
+    "length": 6178,
+    "norm": 110.78953025377139,
+    "snippet": "Ludwig van Beethoven (baptised 17 December 1770 \u2013 26 March 1827) was a German composer and pianist. A seminal figure in the history of music, his style was a key driver of the transition from..."
+  },
+  "doc_073": {
+    "title": "Wolfgang Amadeus Mozart",
+    "filename": "doc_073.txt",
+    "length": 5098,
+    "norm": 102.15797198538819,
+    "snippet": "Wolfgang Amadeus Mozart (27 January 1756 \u2013 5 December 1791) was a Classical composer and musician. He completed more than 800 works in his life\u2014including outstanding examples of most of the genres of..."
+  },
+  "doc_074": {
+    "title": "Johann Sebastian Bach",
+    "filename": "doc_074.txt",
+    "length": 6196,
+    "norm": 109.0064947947375,
+    "snippet": "Johann Sebastian Bach (31 March [O.S. 21 March] 1685 \u2013 28 July 1750) was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments..."
+  },
+  "doc_075": {
+    "title": "Harmony",
+    "filename": "doc_075.txt",
+    "length": 2316,
+    "norm": 58.84203896258785,
+    "snippet": "In music, harmony is the concept of combining different sounds in order to create new, distinct musical ideas. Theories of harmony seek to describe or explain the effects created by distinct pitches..."
+  },
+  "doc_076": {
+    "title": "Rhythm",
+    "filename": "doc_076.txt",
+    "length": 2227,
+    "norm": 62.78587405308838,
+    "snippet": "Rhythm (from Greek \u1fe5\u03c5\u03b8\u03bc\u03cc\u03c2, rhythmos, \"any regular recurring motion, symmetry\") generally means a \"movement marked by the regulated succession of strong and weak elements, or of opposite or different..."
+  },
+  "doc_077": {
+    "title": "Improvisation",
+    "filename": "doc_077.txt",
+    "length": 800,
+    "norm": 41.92647327600743,
+    "snippet": "Improvisation or improvization (often shortened to improv) is the activity of making or doing something not planned beforehand, using whatever can be found. The origin of the word itself is in the..."
+  },
+  "doc_078": {
+    "title": "Orchestra",
+    "filename": "doc_078.txt",
+    "length": 3831,
+    "norm": 76.21657598111595,
+    "snippet": "An orchestra ( ; OR-ki-str\u0259) is a large instrumental ensemble typical of classical music or jazz, which combines instruments from different families. There are typically four main sections of..."
+  },
+  "doc_079": {
+    "title": "Polyphony",
+    "filename": "doc_079.txt",
+    "length": 1339,
+    "norm": 55.07616884520892,
+    "snippet": "Polyphony ( p\u0259-LIF-\u0259-nee) is a type of musical texture consisting of two or more simultaneous lines of independent melody, as opposed to a musical texture with just one voice (monophony) or a texture..."
+  },
+  "doc_080": {
+    "title": "Counterpoint",
+    "filename": "doc_080.txt",
+    "length": 2101,
+    "norm": 61.316651727095085,
+    "snippet": "In music theory, counterpoint is the relationship of two or more simultaneous musical lines (also called voices) that are harmonically dependent on each other, yet independent in rhythm and melodic..."
+  },
+  "doc_081": {
+    "title": "DNA",
+    "filename": "doc_081.txt",
+    "length": 5526,
+    "norm": 89.80124030340365,
+    "snippet": "Deoxyribonucleic acid (; DNA) is a polymer composed of two polynucleotide chains that coil around each other in a double helical structure. DNA carries genetic instructions for the development..."
+  },
+  "doc_082": {
+    "title": "Photosynthesis",
+    "filename": "doc_082.txt",
+    "length": 4502,
+    "norm": 87.65123450195517,
+    "snippet": "Photosynthesis is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy\u2014typically from sunlight\u2014into..."
+  },
+  "doc_083": {
+    "title": "Evolution",
+    "filename": "doc_083.txt",
+    "length": 6341,
+    "norm": 94.10898893012318,
+    "snippet": "Evolution is the change in the heritable characteristics of biological populations over successive generations. It happens when individuals in a population vary in their genetic characteristics and..."
+  },
+  "doc_084": {
+    "title": "Cell (biology)",
+    "filename": "doc_084.txt",
+    "length": 3627,
+    "norm": 78.89659798893776,
+    "snippet": "The cell is the basic structural and functional unit of all forms of life or organisms. The term comes from the Latin word cellula meaning 'small room'. A biological cell basically consists of a..."
+  },
+  "doc_085": {
+    "title": "Genetics",
+    "filename": "doc_085.txt",
+    "length": 3805,
+    "norm": 74.51067137617038,
+    "snippet": "Genetics is the study of genes, genetic variation, and heredity in organisms. It is an important branch in biology because heredity is vital to organisms' evolution. Gregor Mendel, a Moravian..."
+  },
+  "doc_086": {
+    "title": "Mitosis",
+    "filename": "doc_086.txt",
+    "length": 2382,
+    "norm": 65.64466678494048,
+    "snippet": "Mitosis () is a part of the cycle in eukaryotic cells in which replicated chromosomes are separated into two new nuclei. Cell division by mitosis is an equational division which gives rise to..."
+  },
+  "doc_087": {
+    "title": "Neuron",
+    "filename": "doc_087.txt",
+    "length": 4006,
+    "norm": 85.74301674771382,
+    "snippet": "A neuron (American English), neurone (British English), or nerve cell, is an electrically excitable cell that communicates with other cells by firing electric signals called action potentials...."
+  },
+  "doc_088": {
+    "title": "Immune system",
+    "filename": "doc_088.txt",
+    "length": 4705,
+    "norm": 86.28109688511502,
+    "snippet": "The immune system is a network of biological systems that protects an organism from diseases. It detects and responds to a wide variety of pathogens, such as viruses, bacteria, and parasites, as well..."
+  },
+  "doc_089": {
+    "title": "Biodiversity",
+    "filename": "doc_089.txt",
+    "length": 5375,
+    "norm": 89.36204532835445,
+    "snippet": "Biodiversity is the variability of life on Earth. It can be measured on various levels, for example, genetic variability, species diversity, ecosystem diversity, and phylogenetic diversity. Diversity..."
+  },
+  "doc_090": {
+    "title": "Ecosystem",
+    "filename": "doc_090.txt",
+    "length": 2868,
+    "norm": 65.65008187305442,
+    "snippet": "An ecosystem (or ecological system) is a system formed by organisms in interaction with their environment, where the biotic and abiotic components are linked together through nutrient cycles and..."
+  },
+  "doc_091": {
+    "title": "Enzyme",
+    "filename": "doc_091.txt",
+    "length": 3386,
+    "norm": 74.90590835483006,
+    "snippet": "An enzyme is a biological macromolecule, usually a protein, that acts as a biological catalyst, accelerating chemical reactions without being consumed in the process. The molecules on which enzymes..."
+  },
+  "doc_092": {
+    "title": "Protein",
+    "filename": "doc_092.txt",
+    "length": 4046,
+    "norm": 81.30113927240987,
+    "snippet": "Proteins are large biomolecules and macromolecules that comprise one or more long chains of amino acid residues. Proteins perform a vast array of functions within organisms, including catalysing..."
+  },
+  "doc_093": {
+    "title": "Microorganism",
+    "filename": "doc_093.txt",
+    "length": 2534,
+    "norm": 72.74379610410689,
+    "snippet": "A microorganism, or microbe, is an organism of microscopic size, which may exist in its single-celled form or as a colony of cells. The possible existence of unseen microbial life was suspected from..."
+  },
+  "doc_094": {
+    "title": "Virus",
+    "filename": "doc_094.txt",
+    "length": 6374,
+    "norm": 99.67067410794994,
+    "snippet": "A virus is a submicroscopic infectious agent that replicates only inside the living cells of an organism. Viruses infect all life forms, from animals and plants to microorganisms, including bacteria..."
+  },
+  "doc_095": {
+    "title": "Bacteria",
+    "filename": "doc_095.txt",
+    "length": 4802,
+    "norm": 92.62412363741441,
+    "snippet": "Bacteria are ubiquitous, mostly free-living organisms often consisting of one biological cell. They constitute a large domain of prokaryotic microorganisms. Typically a few micrometres in length..."
+  },
+  "doc_096": {
+    "title": "Homeostasis",
+    "filename": "doc_096.txt",
+    "length": 3807,
+    "norm": 83.85426400928527,
+    "snippet": "In biology, homeostasis (in British English also homoeostasis) is the process by which living organisms maintain relatively stable internal physical and chemical conditions despite changes in their..."
+  },
+  "doc_097": {
+    "title": "Metabolism",
+    "filename": "doc_097.txt",
+    "length": 3858,
+    "norm": 79.7713774730305,
+    "snippet": "Metabolism (, from Greek \u03bc\u03b5\u03c4\u03b1\u03b2\u03bf\u03bb\u03ae (metabol\u0113) 'change') refers to the set of life-sustaining chemical reactions that occur within living organisms. The three main functions of metabolism are the..."
+  },
+  "doc_098": {
+    "title": "Natural selection",
+    "filename": "doc_098.txt",
+    "length": 4833,
+    "norm": 88.86293331369778,
+    "snippet": "Natural selection is the differential survival and reproduction of individuals due to differences in the relative fitness endowed on them by their own particular complement of observable..."
+  },
+  "doc_099": {
+    "title": "RNA",
+    "filename": "doc_099.txt",
+    "length": 2306,
+    "norm": 62.23942910316462,
+    "snippet": "Ribonucleic acid (RNA) is a polymeric molecule that is essential for most biological functions, either by performing the function itself (non-coding RNA) or by forming a template for the production..."
+  },
+  "doc_100": {
+    "title": "CRISPR",
+    "filename": "doc_100.txt",
+    "length": 2946,
+    "norm": 69.15485340030077,
+    "snippet": "CRISPR (; acronym for clustered regularly interspaced short palindromic repeats) is a family of DNA sequences found in the genomes of prokaryotic organisms (bacteria and archaea). Each sequence..."
+  },
+  "doc_101": {
+    "title": "Association football",
+    "filename": "doc_101.txt",
+    "length": 4548,
+    "norm": 79.92291585098364,
+    "snippet": "Association football, commonly known as football or soccer, is a team sport played between two teams of 11 players each who mostly use their feet to kick an inflated ball around a pitch (playing..."
+  },
+  "doc_102": {
+    "title": "Basketball",
+    "filename": "doc_102.txt",
+    "length": 5777,
+    "norm": 92.35195575630853,
+    "snippet": "Basketball is a team sport in which two teams of five players each (excluding substitutes) oppose one another on a rectangular court. Players compete with the primary objective of shooting a..."
+  },
+  "doc_103": {
+    "title": "Tennis",
+    "filename": "doc_103.txt",
+    "length": 6917,
+    "norm": 97.68549697151498,
+    "snippet": "Tennis is a racket sport that is played either individually against a single opponent (singles) or between two teams of two players each (doubles). Each player uses a tennis racket strung with a cord..."
+  },
+  "doc_104": {
+    "title": "Olympic Games",
+    "filename": "doc_104.txt",
+    "length": 8176,
+    "norm": 111.33885247550695,
+    "snippet": "The modern Olympic Games (French: Jeux olympiques), also known as the Olympics, are a series of international multi-sport events. Considered among the biggest sporting events in the world, the..."
+  },
+  "doc_105": {
+    "title": "Cricket",
+    "filename": "doc_105.txt",
+    "length": 5543,
+    "norm": 89.83137838921917,
+    "snippet": "Cricket is a bat-and-ball game that is played between two teams of eleven players on a field, at the centre of which is a 22-yard (20-metre; 66-foot) pitch with a wicket at each end, each comprising..."
+  },
+  "doc_106": {
+    "title": "Baseball",
+    "filename": "doc_106.txt",
+    "length": 6595,
+    "norm": 97.22515573756009,
+    "snippet": "Baseball is a bat-and-ball sport played between two teams of nine players each, taking turns batting and fielding. Gameplay centers around the pitcher on the fielding team throwing a baseball to a..."
+  },
+  "doc_107": {
+    "title": "Competitive swimming",
+    "filename": "doc_107.txt",
+    "length": 3407,
+    "norm": 72.69203683737405,
+    "snippet": "Swimming is an individual or team racing sport that requires the use of one's entire body to move through water. The sport takes place in pools or open water (e.g., in a sea or lake). Competitive..."
+  },
+  "doc_108": {
+    "title": "Track and field",
+    "filename": "doc_108.txt",
+    "length": 7142,
+    "norm": 93.91775972237015,
+    "snippet": "Track and field is a sport that includes many different kinds of athletic contests that are based on running, jumping, and throwing. The name used in North America is derived from where the sport..."
+  },
+  "doc_109": {
+    "title": "Ice hockey",
+    "filename": "doc_109.txt",
+    "length": 6065,
+    "norm": 88.98010597390024,
+    "snippet": "Ice hockey, known simply as hockey in North America and parts of Europe, is a team sport played on ice skates, usually on an ice skating rink with lines and markings specific to the sport. It belongs..."
+  },
+  "doc_110": {
+    "title": "Volleyball",
+    "filename": "doc_110.txt",
+    "length": 4448,
+    "norm": 71.50038465953564,
+    "snippet": "Volleyball is a team sport in which two teams of six players are separated by a net. Each team tries to score points by grounding a ball on the other team's court under organized rules. It has been..."
+  },
+  "doc_111": {
+    "title": "Rugby union",
+    "filename": "doc_111.txt",
+    "length": 7172,
+    "norm": 97.9365776637778,
+    "snippet": "Rugby union football, commonly known simply as rugby union or often just rugby, is a close-contact team sport that originated at Rugby School in England in the first half of the 19th century. Rugby..."
+  },
+  "doc_112": {
+    "title": "Cycling",
+    "filename": "doc_112.txt",
+    "length": 4279,
+    "norm": 83.55868213988798,
+    "snippet": "Cycling, also known as bicycling or biking, is the activity of riding a bicycle or other types of pedal-driven human-powered vehicles such as balance bikes, unicycles, tricycles, and quadricycles...."
+  },
+  "doc_113": {
+    "title": "Boxing",
+    "filename": "doc_113.txt",
+    "length": 9838,
+    "norm": 118.88809283341165,
+    "snippet": "Boxing is a combat sport and martial art. Taking place in a boxing ring, it involves two opponents throwing punches at each other for a predetermined amount of time. It is usually done wearing..."
+  },
+  "doc_114": {
+    "title": "Table tennis",
+    "filename": "doc_114.txt",
+    "length": 4175,
+    "norm": 74.9415246849127,
+    "snippet": "Table tennis (also known as ping-pong) is a racket sport derived from tennis but distinguished by its playing surface being atop a stationary table, rather than the court on which players stand...."
+  },
+  "doc_115": {
+    "title": "Badminton",
+    "filename": "doc_115.txt",
+    "length": 4240,
+    "norm": 76.98715493660094,
+    "snippet": "Badminton is a racquet sport played using racquets to hit a shuttlecock across a net. Although it may be played with larger teams, the most common forms of the game are \"singles\" (with one player per..."
+  },
+  "doc_116": {
+    "title": "Gymnastics",
+    "filename": "doc_116.txt",
+    "length": 3497,
+    "norm": 70.47926121553998,
+    "snippet": "Gymnastics is a group of sports that includes physical exercises requiring balance, strength, flexibility, agility, coordination, artistry and endurance. The movements involved in gymnastics..."
+  },
+  "doc_117": {
+    "title": "Marathon",
+    "filename": "doc_117.txt",
+    "length": 4579,
+    "norm": 91.21484544529427,
+    "snippet": "The marathon is a long-distance foot race with a distance of 42.195 kilometres (c. 26.22 mi), usually run as a road race, but the distance can be covered on trail routes. The marathon can be..."
+  },
+  "doc_118": {
+    "title": "Golf",
+    "filename": "doc_118.txt",
+    "length": 5265,
+    "norm": 84.60369406334681,
+    "snippet": "Golf is a club-and-ball sport in which players use various clubs to hit a ball into a series of holes on a course in as few strokes as possible. The game was first played in the 15th century in..."
+  },
+  "doc_119": {
+    "title": "Formula One",
+    "filename": "doc_119.txt",
+    "length": 6425,
+    "norm": 100.9555474324698,
+    "snippet": "Formula One (F1) is the highest class of worldwide racing for open-wheel, single-seater formula racing cars run by the Formula One Group and sanctioned by the F\u00e9d\u00e9ration Internationale de..."
+  },
+  "doc_120": {
+    "title": "Rowing (sport)",
+    "filename": "doc_120.txt",
+    "length": 3828,
+    "norm": 76.95535370573931,
+    "snippet": "Rowing, often called crew in the United States, is the sport of racing boats using oars. It differs from paddling sports in that rowing oars (called blades in the United Kingdom) are attached to the..."
+  }
+}

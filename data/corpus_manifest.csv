@@ -1,0 +1,121 @@
+doc_id,filename,topic,title,word_count
+doc_001,doc_001.txt,Computer Science,Information retrieval,3456
+doc_002,doc_002.txt,Computer Science,Machine learning,8732
+doc_003,doc_003.txt,Computer Science,Artificial intelligence,13401
+doc_004,doc_004.txt,Computer Science,Algorithm,3927
+doc_005,doc_005.txt,Computer Science,Data structure,1405
+doc_006,doc_006.txt,Computer Science,Operating system,6035
+doc_007,doc_007.txt,Computer Science,Computer network,7753
+doc_008,doc_008.txt,Computer Science,Database,8665
+doc_009,doc_009.txt,Computer Science,Cryptography,8031
+doc_010,doc_010.txt,Computer Science,Compiler,5864
+doc_011,doc_011.txt,Computer Science,Neural network (machine learning),7057
+doc_012,doc_012.txt,Computer Science,Natural language processing,4409
+doc_013,doc_013.txt,Computer Science,Distributed computing,4087
+doc_014,doc_014.txt,Computer Science,Software engineering,3832
+doc_015,doc_015.txt,Computer Science,Programming language,5123
+doc_016,doc_016.txt,Computer Science,Computer architecture,2779
+doc_017,doc_017.txt,Computer Science,Hash table,4173
+doc_018,doc_018.txt,Computer Science,Binary search,6445
+doc_019,doc_019.txt,Computer Science,Graph theory,7181
+doc_020,doc_020.txt,Computer Science,Big O notation,4810
+doc_021,doc_021.txt,Physics,Quantum mechanics,6781
+doc_022,doc_022.txt,Physics,General relativity,10709
+doc_023,doc_023.txt,Physics,Thermodynamics,4760
+doc_024,doc_024.txt,Physics,Electromagnetism,2812
+doc_025,doc_025.txt,Physics,Classical mechanics,5022
+doc_026,doc_026.txt,Physics,Special relativity,15742
+doc_027,doc_027.txt,Physics,Black hole,11214
+doc_028,doc_028.txt,Physics,Nuclear fusion,9477
+doc_029,doc_029.txt,Physics,Superconductivity,5056
+doc_030,doc_030.txt,Physics,Optics,10017
+doc_031,doc_031.txt,Physics,Fluid dynamics,3682
+doc_032,doc_032.txt,Physics,Standard Model,4647
+doc_033,doc_033.txt,Physics,Photoelectric effect,4956
+doc_034,doc_034.txt,Physics,Entropy,8896
+doc_035,doc_035.txt,Physics,String theory,12964
+doc_036,doc_036.txt,Physics,Dark matter,9025
+doc_037,doc_037.txt,Physics,Wave–particle duality,1987
+doc_038,doc_038.txt,Physics,Gravity,5920
+doc_039,doc_039.txt,Physics,Semiconductor,4533
+doc_040,doc_040.txt,Physics,Laser,9948
+doc_041,doc_041.txt,World History,Ancient Egypt,13177
+doc_042,doc_042.txt,World History,Roman Empire,15183
+doc_043,doc_043.txt,World History,Renaissance,10420
+doc_044,doc_044.txt,World History,Industrial Revolution,17355
+doc_045,doc_045.txt,World History,World War I,13903
+doc_046,doc_046.txt,World History,World War II,12878
+doc_047,doc_047.txt,World History,French Revolution,13272
+doc_048,doc_048.txt,World History,Cold War,16175
+doc_049,doc_049.txt,World History,Silk Road,8553
+doc_050,doc_050.txt,World History,Ottoman Empire,15036
+doc_051,doc_051.txt,World History,Byzantine Empire,9131
+doc_052,doc_052.txt,World History,Age of Discovery,17537
+doc_053,doc_053.txt,World History,Ancient Greece,7609
+doc_054,doc_054.txt,World History,Mongol Empire,10808
+doc_055,doc_055.txt,World History,Printing press,5724
+doc_056,doc_056.txt,World History,Ming dynasty,11733
+doc_057,doc_057.txt,World History,Mesopotamia,7593
+doc_058,doc_058.txt,World History,Aztec Empire,6715
+doc_059,doc_059.txt,World History,Magna Carta,11240
+doc_060,doc_060.txt,World History,Space Race,16141
+doc_061,doc_061.txt,Music,Classical music,6417
+doc_062,doc_062.txt,Music,Jazz,15688
+doc_063,doc_063.txt,Music,Rock music,14075
+doc_064,doc_064.txt,Music,Symphony,3147
+doc_065,doc_065.txt,Music,Piano,9836
+doc_066,doc_066.txt,Music,Violin,10871
+doc_067,doc_067.txt,Music,Guitar,10014
+doc_068,doc_068.txt,Music,Opera,10882
+doc_069,doc_069.txt,Music,Blues,9768
+doc_070,doc_070.txt,Music,Hip-hop,8257
+doc_071,doc_071.txt,Music,Electronic music,10335
+doc_072,doc_072.txt,Music,Ludwig van Beethoven,10846
+doc_073,doc_073.txt,Music,Wolfgang Amadeus Mozart,8747
+doc_074,doc_074.txt,Music,Johann Sebastian Bach,10089
+doc_075,doc_075.txt,Music,Harmony,4083
+doc_076,doc_076.txt,Music,Rhythm,3737
+doc_077,doc_077.txt,Music,Improvisation,1317
+doc_078,doc_078.txt,Music,Orchestra,6397
+doc_079,doc_079.txt,Music,Polyphony,2140
+doc_080,doc_080.txt,Music,Counterpoint,3530
+doc_081,doc_081.txt,Biology,DNA,9205
+doc_082,doc_082.txt,Biology,Photosynthesis,7357
+doc_083,doc_083.txt,Biology,Evolution,10653
+doc_084,doc_084.txt,Biology,Cell (biology),6010
+doc_085,doc_085.txt,Biology,Genetics,6394
+doc_086,doc_086.txt,Biology,Mitosis,3978
+doc_087,doc_087.txt,Biology,Neuron,6512
+doc_088,doc_088.txt,Biology,Immune system,7662
+doc_089,doc_089.txt,Biology,Biodiversity,8604
+doc_090,doc_090.txt,Biology,Ecosystem,4701
+doc_091,doc_091.txt,Biology,Enzyme,5755
+doc_092,doc_092.txt,Biology,Protein,6577
+doc_093,doc_093.txt,Biology,Microorganism,4338
+doc_094,doc_094.txt,Biology,Virus,10802
+doc_095,doc_095.txt,Biology,Bacteria,7957
+doc_096,doc_096.txt,Biology,Homeostasis,6481
+doc_097,doc_097.txt,Biology,Metabolism,6538
+doc_098,doc_098.txt,Biology,Natural selection,8299
+doc_099,doc_099.txt,Biology,RNA,3797
+doc_100,doc_100.txt,Biology,CRISPR,4569
+doc_101,doc_101.txt,Sports,Association football,7850
+doc_102,doc_102.txt,Sports,Basketball,9795
+doc_103,doc_103.txt,Sports,Tennis,11773
+doc_104,doc_104.txt,Sports,Olympic Games,13826
+doc_105,doc_105.txt,Sports,Cricket,9969
+doc_106,doc_106.txt,Sports,Baseball,10963
+doc_107,doc_107.txt,Sports,Competitive swimming,5784
+doc_108,doc_108.txt,Sports,Track and field,12119
+doc_109,doc_109.txt,Sports,Ice hockey,10122
+doc_110,doc_110.txt,Sports,Volleyball,8054
+doc_111,doc_111.txt,Sports,Rugby union,11882
+doc_112,doc_112.txt,Sports,Cycling,6878
+doc_113,doc_113.txt,Sports,Boxing,16650
+doc_114,doc_114.txt,Sports,Table tennis,7429
+doc_115,doc_115.txt,Sports,Badminton,7333
+doc_116,doc_116.txt,Sports,Gymnastics,5872
+doc_117,doc_117.txt,Sports,Marathon,7462
+doc_118,doc_118.txt,Sports,Golf,9300
+doc_119,doc_119.txt,Sports,Formula One,10389
+doc_120,doc_120.txt,Sports,Rowing (sport),6412

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ doc.title }} — VectorSearch</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="document-mode">
+  <header class="results-header">
+    <a class="wordmark compact" href="{{ url_for('index') }}">
+      <span class="wm-blue">V</span><span class="wm-red">e</span><span class="wm-yellow">c</span><span class="wm-blue">t</span><span class="wm-green">o</span><span class="wm-red">r</span><span class="wm-dark">Search</span>
+    </a>
+    <a
+      class="back-link"
+      href="{{ url_for('index', q=query) if query else url_for('index') }}"
+    >&larr; Back to results</a>
+  </header>
+
+  <main class="document-container">
+    <article class="document-article">
+      <div class="document-meta">
+        <span>ID: <strong>{{ doc.doc_id }}</strong></span>
+        <span>File: <code>{{ doc.filename }}</code></span>
+        <span>Indexed tokens: <strong>{{ doc.length }}</strong></span>
+      </div>
+      <h1 class="document-title">{{ doc.title }}</h1>
+      <div class="document-body">{{ doc.body }}</div>
+    </article>
+  </main>
+</body>
+</html>

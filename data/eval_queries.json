@@ -1,0 +1,34 @@
+[
+  {
+    "query": "machine learning neural networks",
+    "relevant_docs": ["doc_002", "doc_003", "doc_011", "doc_012"]
+  },
+  {
+    "query": "algorithms data structures complexity",
+    "relevant_docs": ["doc_004", "doc_005", "doc_017", "doc_018", "doc_019", "doc_020"]
+  },
+  {
+    "query": "quantum relativity spacetime",
+    "relevant_docs": ["doc_021", "doc_022", "doc_026", "doc_027", "doc_035", "doc_036", "doc_037", "doc_038"]
+  },
+  {
+    "query": "ancient empires civilization trade",
+    "relevant_docs": ["doc_041", "doc_042", "doc_049", "doc_050", "doc_051", "doc_053", "doc_054", "doc_056", "doc_057", "doc_058"]
+  },
+  {
+    "query": "classical symphony orchestra composers",
+    "relevant_docs": ["doc_061", "doc_064", "doc_065", "doc_066", "doc_068", "doc_072", "doc_073", "doc_074", "doc_078"]
+  },
+  {
+    "query": "dna genetics gene editing rna",
+    "relevant_docs": ["doc_081", "doc_084", "doc_085", "doc_086", "doc_091", "doc_092", "doc_099", "doc_100"]
+  },
+  {
+    "query": "racket ball court sports",
+    "relevant_docs": ["doc_103", "doc_110", "doc_114", "doc_115"]
+  },
+  {
+    "query": "world war revolution cold war",
+    "relevant_docs": ["doc_044", "doc_045", "doc_046", "doc_047", "doc_048", "doc_060"]
+  }
+]
